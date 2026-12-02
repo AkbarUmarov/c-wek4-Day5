@@ -1,0 +1,14 @@
+C:\Users\arthu\OneDrive\Desktop\c#Wek4Day5\bin\Debug\net10.0\c#Wek4Day5.exe
+C:\Users\arthu\OneDrive\Desktop\c#Wek4Day5\bin\Debug\net10.0\c#Wek4Day5.deps.json
+C:\Users\arthu\OneDrive\Desktop\c#Wek4Day5\bin\Debug\net10.0\c#Wek4Day5.runtimeconfig.json
+C:\Users\arthu\OneDrive\Desktop\c#Wek4Day5\bin\Debug\net10.0\c#Wek4Day5.dll
+C:\Users\arthu\OneDrive\Desktop\c#Wek4Day5\bin\Debug\net10.0\c#Wek4Day5.pdb
+C:\Users\arthu\OneDrive\Desktop\c#Wek4Day5\obj\Debug\net10.0\c#Wek4Day5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arthu\OneDrive\Desktop\c#Wek4Day5\obj\Debug\net10.0\c#Wek4Day5.AssemblyInfoInputs.cache
+C:\Users\arthu\OneDrive\Desktop\c#Wek4Day5\obj\Debug\net10.0\c#Wek4Day5.AssemblyInfo.cs
+C:\Users\arthu\OneDrive\Desktop\c#Wek4Day5\obj\Debug\net10.0\c#Wek4Day5.csproj.CoreCompileInputs.cache
+C:\Users\arthu\OneDrive\Desktop\c#Wek4Day5\obj\Debug\net10.0\c#Wek4Day5.dll
+C:\Users\arthu\OneDrive\Desktop\c#Wek4Day5\obj\Debug\net10.0\refint\c#Wek4Day5.dll
+C:\Users\arthu\OneDrive\Desktop\c#Wek4Day5\obj\Debug\net10.0\c#Wek4Day5.pdb
+C:\Users\arthu\OneDrive\Desktop\c#Wek4Day5\obj\Debug\net10.0\c#Wek4Day5.genruntimeconfig.cache
+C:\Users\arthu\OneDrive\Desktop\c#Wek4Day5\obj\Debug\net10.0\ref\c#Wek4Day5.dll
